@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sahara Starfarer — a tiny space survey game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="topbar">
+    <span id="game-title">SAHARA STARFARER</span>
+    <span class="hud-label">FUEL</span>
+    <div id="fuel-track"><div id="fuel-fill"></div></div>
+    <span id="fuel-num">100</span>
+    <span class="hud-label">CREDITS</span>
+    <span id="credits">120</span>
+    <span class="hud-label">ORE</span>
+    <span id="ore">0</span>
+    <span class="hud-label">SOL</span>
+    <span id="sol">1</span>
+    <span id="mode-label">DEEP SPACE</span>
+  </div>
+  <div id="wrap">
+    <canvas id="game" width="1280" height="716"></canvas>
+    <div id="log">
+      <div id="log-title">DISCOVERY LOG</div>
+      <div id="log-rows"></div>
+      <div id="log-foot">Surveyed: <span id="surveyed">0 / 5</span></div>
+    </div>
+    <div id="banner" class="hidden">
+      <div id="banner-title"></div>
+      <div id="banner-sub"></div>
+    </div>
+    <div id="toast" class="hidden"></div>
+  </div>
+  <div id="hintbar">
+    Arrows/WASD fly · L land / take off · Click a planet to set course · On the surface: drive the rover, SPACE scans, drive to a glowing find to collect · F refuel at The Caravan
+  </div>
+  <script src="src/config.js"></script>
+  <script src="src/random.js"></script>
+  <script src="src/world.js"></script>
+  <script src="src/render.js"></script>
+  <script src="src/input.js"></script>
+  <script src="src/shots.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
